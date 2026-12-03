@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "skybattlestats",
+	"version": "${version}",
+	"name": "SkyBattle Stats",
+	"description": "Tracks your Sky Battle kills, deaths and games on MCC Island, shows them in a menu (default key: J) and uploads them for player stats cards.",
+	"authors": [
+		"Kricostro"
+	],
+	"license": "MIT",
+	"icon": "assets/skybattlestats/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.skybattlestats.SkyBattleStatsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
