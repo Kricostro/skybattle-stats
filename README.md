@@ -43,7 +43,7 @@ cd mod
 ./gradlew build
 ```
 
-The mod is `mod/build/libs/skybattlestats-<version>.jar` (not the `-sources` jar).
+The mod is `mod/build/libs/skybattlestats-<version>.jar`.
 
 ## License
 
