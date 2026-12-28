@@ -1,0 +1,8 @@
+.gradle/
+build/
+out/
+run/
+*.iml
+.idea/
+# made by "java tools/Release.java keygen"
+skybattlestats-update-key.txt
