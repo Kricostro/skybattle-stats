@@ -1,11 +1,6 @@
 # SkyBattle Stats
 
-A Fabric client mod that tracks your **Sky Battle** stats on **MCC Island**. Every game is tracked from the chat
-automatically. Press **J** to open the menu.
-
-## Download
-
-Pick your Minecraft version. Clicking the link downloads the mod.
+## Download for your Minecraft version
 
 | Minecraft version | Download the mod | You also need |
 |---|---|---|
@@ -18,6 +13,9 @@ Current version: **1.8.6** ([all versions and what's new](https://github.com/Kri
 
 > **Updating from 1.8.4 or older?** Those versions can't find new updates any more. Download the new file once and
 > delete the old one. After that the mod updates itself.
+
+A Fabric client mod that tracks your **Sky Battle** stats on **MCC Island**. Every game is tracked from the chat
+automatically. Press **J** to open the menu.
 
 ## Install
 
@@ -57,11 +55,11 @@ The mod only reads chat while you're on MCC Island; chat on other servers is ign
 
 ## Build it yourself
 
-Each Minecraft version has its own folder: [`mc-26.3`](mc-26.3), [`mc-26.2`](mc-26.2), [`mc-26.1`](mc-26.1) and
-[`mc-1.21.11`](mc-1.21.11). You need Java 25 (Java 21 or newer for 1.21.11).
+The code is in [`source`](source), with a folder for each Minecraft version: [`mc-26.3`](source/mc-26.3), [`mc-26.2`](source/mc-26.2), [`mc-26.1`](source/mc-26.1) and
+[`mc-1.21.11`](source/mc-1.21.11). You need Java 25 (Java 21 or newer for 1.21.11).
 
 ```bash
-cd mc-26.2
+cd source/mc-26.2
 java tools/Release.java keygen   # only once per folder; makes the key file the build expects
 cd mod
 ./gradlew build
